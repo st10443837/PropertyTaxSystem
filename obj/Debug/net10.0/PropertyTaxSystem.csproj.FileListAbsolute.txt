@@ -1,0 +1,14 @@
+C:\Users\Janua\.vscode\PropertyTaxSystem\bin\Debug\net10.0\PropertyTaxSystem.exe
+C:\Users\Janua\.vscode\PropertyTaxSystem\bin\Debug\net10.0\PropertyTaxSystem.deps.json
+C:\Users\Janua\.vscode\PropertyTaxSystem\bin\Debug\net10.0\PropertyTaxSystem.runtimeconfig.json
+C:\Users\Janua\.vscode\PropertyTaxSystem\bin\Debug\net10.0\PropertyTaxSystem.dll
+C:\Users\Janua\.vscode\PropertyTaxSystem\bin\Debug\net10.0\PropertyTaxSystem.pdb
+C:\Users\Janua\.vscode\PropertyTaxSystem\obj\Debug\net10.0\PropertyTaxSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Janua\.vscode\PropertyTaxSystem\obj\Debug\net10.0\PropertyTaxSystem.AssemblyInfoInputs.cache
+C:\Users\Janua\.vscode\PropertyTaxSystem\obj\Debug\net10.0\PropertyTaxSystem.AssemblyInfo.cs
+C:\Users\Janua\.vscode\PropertyTaxSystem\obj\Debug\net10.0\PropertyTaxSystem.csproj.CoreCompileInputs.cache
+C:\Users\Janua\.vscode\PropertyTaxSystem\obj\Debug\net10.0\PropertyTaxSystem.dll
+C:\Users\Janua\.vscode\PropertyTaxSystem\obj\Debug\net10.0\refint\PropertyTaxSystem.dll
+C:\Users\Janua\.vscode\PropertyTaxSystem\obj\Debug\net10.0\PropertyTaxSystem.pdb
+C:\Users\Janua\.vscode\PropertyTaxSystem\obj\Debug\net10.0\PropertyTaxSystem.genruntimeconfig.cache
+C:\Users\Janua\.vscode\PropertyTaxSystem\obj\Debug\net10.0\ref\PropertyTaxSystem.dll
